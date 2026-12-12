@@ -1,0 +1,156 @@
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #edf3ff, #f8faff);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 12px 45px rgba(30, 60, 110, 0.09);
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #3978f6;
+  margin-bottom: 35px;
+}
+
+.login-logo h2 {
+  color: #172033;
+  font-size: 25px;
+}
+
+.login-logo h2 span {
+  color: #3978f6;
+}
+
+.login-card h1 {
+  font-size: 27px;
+  color: #172033;
+}
+
+.login-subtitle {
+  color: #8994a6;
+  font-size: 13px;
+  margin: 9px 0 25px;
+}
+
+.login-role {
+  display: flex;
+  background: #f1f4f9;
+  padding: 5px;
+  border-radius: 9px;
+  margin-bottom: 25px;
+}
+
+.login-role button {
+  flex: 1;
+  padding: 11px;
+  border-radius: 7px;
+  background: transparent;
+  color: #687386;
+  font-weight: 600;
+}
+
+.login-role button.active {
+  background: #3978f6;
+  color: white;
+}
+
+.login-card form > label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 17px 0 8px;
+  color: #344054;
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  border: 1px solid #e2e7ef;
+  border-radius: 9px;
+  color: #8a95a8;
+}
+
+.login-input:focus-within {
+  border-color: #3978f6;
+}
+
+.login-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 23px;
+  font-size: 11px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #687386;
+}
+
+.login-options a,
+.register-link a {
+  color: #3978f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 9px;
+  background: #3978f6;
+  color: white;
+  font-weight: 600;
+}
+
+.login-button:hover {
+  background: #245fd1;
+}
+
+.register-link {
+  text-align: center;
+  font-size: 12px;
+  color: #8994a6;
+  margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+}
+
+.login-error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 12px;
+  line-height: 1.5;
+}
