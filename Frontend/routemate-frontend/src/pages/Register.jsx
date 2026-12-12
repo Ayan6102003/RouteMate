@@ -29,6 +29,13 @@ function Register() {
 
     setError("");
     setSuccess("");
+
+    // Validate mobile number
+    if (!/^[0-9]{10}$/.test(phone)) {
+      setError("Please enter a valid 10-digit mobile number.");
+      return;
+    }
+
     setLoading(true);
 
     try {
@@ -124,9 +131,13 @@ function Register() {
             <Phone size={18} />
             <input
               type="tel"
-              placeholder="Enter your phone number"
+              inputMode="numeric"
+              maxLength={10}
+              placeholder="Enter your 10-digit phone number"
               value={phone}
-              onChange={(e) => setPhone(e.target.value)}
+              onChange={(e) =>
+                setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))
+              }
               required
             />
           </div>
